@@ -41,7 +41,10 @@ public class PlayerMov : MonoBehaviour
         }
         else
         {
-            rb.transform.rotation = Quaternion.Euler(0, angulo, 0);
+            if (movimiento.magnitude > 0.1f)
+            {
+                rb.transform.rotation = Quaternion.Euler(0, angulo, 0);
+            }
             seMueve = true;
         }
 

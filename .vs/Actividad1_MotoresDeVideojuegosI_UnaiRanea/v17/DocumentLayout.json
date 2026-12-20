@@ -3,16 +3,36 @@
   "WorkspaceRootPath": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|z:\\0_unir\\2\\motores\\actividad1\\git\\actividad1_motoresdevideojuegosi_unairanea\\assets\\scripts\\llaves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\llaves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|z:\\0_unir\\2\\motores\\actividad1\\git\\actividad1_motoresdevideojuegosi_unairanea\\assets\\scripts\\objectgrab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objectgrab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|z:\\0_unir\\2\\motores\\actividad1\\git\\actividad1_motoresdevideojuegosi_unairanea\\assets\\scripts\\playermov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\assets\\scripts\\playermov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\assets\\scripts\\cameramov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameramov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|z:\\0_unir\\2\\motores\\actividad1\\git\\actividad1_motoresdevideojuegosi_unairanea\\assets\\scripts\\puertas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\puertas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\assets\\scripts\\cannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\assets\\scripts\\lava.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\lava.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\assets\\scripts\\grabarvideo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\grabarvideo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\assets\\scripts\\llaves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\llaves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A6B3B714-CDED-0CB0-517C-F30E8CF6C1CC}|Assembly-CSharp.csproj|Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\assets\\scripts\\monstruos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -47,15 +67,64 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Llaves.cs",
-              "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Llaves.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Llaves.cs",
-              "ToolTip": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Llaves.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Llaves.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Title": "ObjectGrab.cs",
+              "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\ObjectGrab.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ObjectGrab.cs",
+              "ToolTip": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\ObjectGrab.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ObjectGrab.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T01:48:34.136Z",
+              "WhenOpened": "2026-12-20T14:28:25.094Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Puertas.cs",
+              "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Puertas.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Puertas.cs",
+              "ToolTip": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Puertas.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Puertas.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwCQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T14:02:55.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cannon.cs",
+              "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Cannon.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Cannon.cs",
+              "ToolTip": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Cannon.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Cannon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:56:33.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Lava.cs",
+              "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Lava.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Lava.cs",
+              "ToolTip": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Lava.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Lava.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T20:27:27.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GrabarVideo.cs",
+              "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\GrabarVideo.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GrabarVideo.cs",
+              "ToolTip": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\GrabarVideo.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GrabarVideo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T20:21:29.134Z"
             },
             {
               "$type": "Document",
@@ -65,10 +134,22 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMov.cs",
               "ToolTip": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\PlayerMov.cs",
               "RelativeToolTip": "Assets\\Scripts\\PlayerMov.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwCUAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T01:46:10.724Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Llaves.cs",
+              "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Llaves.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Llaves.cs",
+              "ToolTip": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Llaves.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Llaves.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T01:48:34.136Z"
             },
             {
               "$type": "Document",
@@ -80,11 +161,12 @@
               "RelativeToolTip": "Assets\\Scripts\\CameraMov.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T01:34:19.844Z"
+              "WhenOpened": "2026-11-27T01:34:19.844Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "Monstruos.cs",
               "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Monstruos.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Monstruos.cs",
@@ -96,7 +178,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "Cajas.cs",
               "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Cajas.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Cajas.cs",
@@ -108,7 +190,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
               "Title": "Controles.cs",
               "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Controles.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Controles.cs",
@@ -120,7 +202,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 12,
               "Title": "Inicio.cs",
               "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\Inicio.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Inicio.cs",
@@ -132,7 +214,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 11,
               "Title": "MenuPrincipal.cs",
               "DocumentMoniker": "Z:\\0_unir\\2\\motores\\actividad1\\git\\Actividad1_MotoresDeVideojuegosI_UnaiRanea\\Assets\\Scripts\\MenuPrincipal.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\MenuPrincipal.cs",

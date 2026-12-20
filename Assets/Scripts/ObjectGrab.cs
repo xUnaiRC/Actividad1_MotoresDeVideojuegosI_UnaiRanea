@@ -8,6 +8,8 @@ public class ObjectGrab : MonoBehaviour
     public GameObject player;
     public float alturaObjeto;
 
+    private float fuerzaDisparo = 20f;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -26,6 +28,11 @@ public class ObjectGrab : MonoBehaviour
         {
             rb.useGravity = true;
         }
+
+        if (objetoAgarrado == this && Input.GetMouseButtonDown(1))
+        {
+            DispararObjeto();
+        }
     }
 
     private void OnMouseDown()
@@ -36,23 +43,43 @@ public class ObjectGrab : MonoBehaviour
     }
     private void OnMouseDrag()
     {
-        Vector3 posicionMouse = Input.mousePosition;
+        if (agarrando && objetoAgarrado == this)
+        {
+            Vector3 posicionMouse = Input.mousePosition;
 
-        posicionMouse.z = Camera.main.WorldToScreenPoint(transform.position).z;
+            posicionMouse.z = Camera.main.WorldToScreenPoint(transform.position).z;
 
-        Vector3 nuevaPosicion = Camera.main.ScreenToWorldPoint(posicionMouse);
+            Vector3 nuevaPosicion = Camera.main.ScreenToWorldPoint(posicionMouse);
 
-        alturaObjeto += Input.GetAxis("Mouse ScrollWheel");
+            alturaObjeto += Input.GetAxis("Mouse ScrollWheel");
 
-        nuevaPosicion.y = player.transform.position.y + alturaObjeto;
+            nuevaPosicion.y = player.transform.position.y + alturaObjeto;
 
-        transform.position = nuevaPosicion;
+            transform.position = nuevaPosicion;
+        }
     }
+
     private void OnMouseUp()
+    {
+        if (objetoAgarrado == this)
+        {
+            agarrando = false;
+            objetoAgarrado = null;
+            rb.collisionDetectionMode = CollisionDetectionMode.Discrete;
+        }
+    }
+
+    private void DispararObjeto()
     {
         agarrando = false;
         objetoAgarrado = null;
-        rb.collisionDetectionMode = CollisionDetectionMode.Discrete;
+
+        rb.useGravity = true;
+        rb.isKinematic = false;
+
+        rb.AddForce(-player.transform.right * fuerzaDisparo, ForceMode.Impulse);
+
+        rb.collisionDetectionMode = CollisionDetectionMode.Continuous;
     }
 
 }
