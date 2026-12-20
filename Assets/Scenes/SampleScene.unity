@@ -15696,6 +15696,55 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4923659927248816565, guid: 6f9147786e64a874cafa157761ff0b37, type: 3}
   m_PrefabInstance: {fileID: 1000054278}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1004035408
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1004035409}
+  - component: {fileID: 1004035410}
+  m_Layer: 0
+  m_Name: GestorBotones
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1004035409
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004035408}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1203144410}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1004035410
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004035408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41cf616d0b8cb4043bd66f3221eb31b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Botones
+  carcel: {fileID: 1140486445}
+  boton1: {fileID: 1254050323}
+  boton2: {fileID: 1385688557}
+  boton3: {fileID: 1524378492}
+  boton4: {fileID: 2110507843}
 --- !u!1001 &1004302301
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16572,6 +16621,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1203144410}
     m_Modifications:
+    - target: {fileID: -3853728818966013154, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
+      propertyPath: botones
+      value: 
+      objectReference: {fileID: 1004035410}
     - target: {fileID: 8798742895108879510, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
       propertyPath: m_Name
       value: Boton (2)
@@ -17785,6 +17838,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3795378599927060384, guid: 634a300ddc8757b478de48b7fe08746c, type: 3}
   m_PrefabInstance: {fileID: 1137448741}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1140486445 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 45166341946442111, guid: e0245cc5ae94582479e39c5b3db682c4, type: 3}
+  m_PrefabInstance: {fileID: 8961220864940682567}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1144325802
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18939,6 +18997,7 @@ Transform:
   - {fileID: 567805920}
   - {fileID: 1713919709}
   - {fileID: 1561818398}
+  - {fileID: 1004035409}
   m_Father: {fileID: 2067614111}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1203321877
@@ -19747,6 +19806,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4923659927248816565, guid: 6f9147786e64a874cafa157761ff0b37, type: 3}
   m_PrefabInstance: {fileID: 1252624307}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1254050323 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8798742895108879510, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
+  m_PrefabInstance: {fileID: 8922594408257820964}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1259309632
 GameObject:
   m_ObjectHideFlags: 0
@@ -20243,7 +20307,7 @@ Transform:
   m_GameObject: {fileID: 1320424883}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 6.33, z: 250.83}
+  m_LocalPosition: {x: 4.73, y: 5.72, z: 246.35}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -20268,7 +20332,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 51.35, y: 12.38, z: 31.52}
+  m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1320424886
 MonoBehaviour:
@@ -21341,6 +21405,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 3795378599927060384, guid: 634a300ddc8757b478de48b7fe08746c, type: 3}
   m_PrefabInstance: {fileID: 1384209133}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1385688557 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8798742895108879510, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
+  m_PrefabInstance: {fileID: 2037538119}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1385797655
 PrefabInstance:
@@ -23841,6 +23910,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 3795378599927060384, guid: 634a300ddc8757b478de48b7fe08746c, type: 3}
   m_PrefabInstance: {fileID: 1522013009}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1524378492 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8798742895108879510, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
+  m_PrefabInstance: {fileID: 1074764837}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1525239259
 PrefabInstance:
@@ -27182,6 +27256,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1203144410}
     m_Modifications:
+    - target: {fileID: -3853728818966013154, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
+      propertyPath: botones
+      value: 
+      objectReference: {fileID: 1004035410}
     - target: {fileID: 8798742895108879510, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
       propertyPath: m_Name
       value: Boton (3)
@@ -31030,6 +31108,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1203144410}
     m_Modifications:
+    - target: {fileID: -3853728818966013154, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
+      propertyPath: botones
+      value: 
+      objectReference: {fileID: 1004035410}
     - target: {fileID: 8798742895108879510, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
       propertyPath: m_Name
       value: Boton (1)
@@ -32607,6 +32689,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1458671831413925988, guid: bf7c47781b363c64f914371584b3ec7f, type: 3}
   m_PrefabInstance: {fileID: 2102809853}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2110507843 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8798742895108879510, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
+  m_PrefabInstance: {fileID: 1767182629}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2115836907
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33181,17 +33268,21 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2723530819020839324, guid: 22026450cd1e6dd479b98edbebe01282, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8512751594247442676, guid: 22026450cd1e6dd479b98edbebe01282, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.34
       objectReference: {fileID: 0}
     - target: {fileID: 8512751594247442676, guid: 22026450cd1e6dd479b98edbebe01282, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.89
+      value: 1.73
       objectReference: {fileID: 0}
     - target: {fileID: 8512751594247442676, guid: 22026450cd1e6dd479b98edbebe01282, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -12.93
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8512751594247442676, guid: 22026450cd1e6dd479b98edbebe01282, type: 3}
       propertyPath: m_LocalRotation.w
@@ -33526,6 +33617,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1203144410}
     m_Modifications:
+    - target: {fileID: -3853728818966013154, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
+      propertyPath: botones
+      value: 
+      objectReference: {fileID: 1004035410}
     - target: {fileID: 8798742895108879510, guid: 069420df779fc1447b83e8e929a1680b, type: 3}
       propertyPath: m_Name
       value: Boton
