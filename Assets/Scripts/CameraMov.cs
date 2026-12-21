@@ -16,8 +16,9 @@ public class CameraMov : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.position = new Vector3(player.transform.position.x + offset.x,
-                                         alturaCamaraConst,
-                                         player.transform.position.z + offset.z);
+        float posicionX = player.transform.position.x + offset.x;
+        float posicionZ = Mathf.Max(player.transform.position.z + offset.z, -23.5f);
+
+        transform.position = new Vector3(posicionX, alturaCamaraConst, posicionZ);
     }
 }

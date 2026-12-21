@@ -63,9 +63,12 @@
   <ItemGroup>
     <Compile Include="Assets\Scripts\Cajas.cs" />
     <Compile Include="Assets\Scripts\Cannon.cs" />
+    <Compile Include="Assets\Scripts\CannonBullet.cs" />
+    <Compile Include="Assets\Scripts\PlayerHealth.cs" />
     <Compile Include="Assets\Scripts\PlayerMov.cs" />
     <Compile Include="Assets\Scripts\Boton.cs" />
     <Compile Include="Assets\Scripts\GrabarVideo.cs" />
+    <Compile Include="Assets\Scripts\DestroyBullet.cs" />
     <Compile Include="Assets\Scripts\Fin.cs" />
     <Compile Include="Assets\Scripts\Puertas.cs" />
     <Compile Include="Assets\Scripts\Botones.cs" />
