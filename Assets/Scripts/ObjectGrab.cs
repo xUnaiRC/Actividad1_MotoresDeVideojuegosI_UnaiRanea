@@ -77,7 +77,7 @@ public class ObjectGrab : MonoBehaviour
         rb.useGravity = true;
         rb.isKinematic = false;
 
-        rb.AddForce(-player.transform.right * fuerzaDisparo, ForceMode.Impulse);
+        rb.AddForce(player.transform.forward * fuerzaDisparo, ForceMode.Impulse);
 
         rb.collisionDetectionMode = CollisionDetectionMode.Continuous;
     }

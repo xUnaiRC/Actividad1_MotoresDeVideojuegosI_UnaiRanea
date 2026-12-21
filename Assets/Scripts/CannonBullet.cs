@@ -6,10 +6,12 @@ public class CannonBullet : MonoBehaviour
     private float tiempoDisparar;
     public GameObject bullet;
     public Transform origin;
+    public GameObject player;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        player = GameObject.FindWithTag("Player");
         tiempoDisparar = Random.Range(1.0f, 4.0f);
     }
 
@@ -18,7 +20,10 @@ public class CannonBullet : MonoBehaviour
     {
         timer += Time.deltaTime;
 
-        if(timer >= tiempoDisparar)
+        Vector3 direccion = transform.position - player.transform.position;
+        float longitud = direccion.magnitude;
+
+        if(timer >= tiempoDisparar && longitud <= 20f)
         {
             GameObject nuevaBala = Instantiate(bullet, origin.position, origin.rotation);
             Rigidbody rb = nuevaBala.GetComponent<Rigidbody>();
@@ -33,7 +38,7 @@ public class CannonBullet : MonoBehaviour
         if (collision.gameObject.CompareTag("Caja"))
         {
             Rigidbody rb = collision.gameObject.GetComponent<Rigidbody>();
-            if(rb.linearVelocity.magnitude > 5f)
+            if(rb.linearVelocity.magnitude > 3f)
             {
                 Destroy(this.gameObject);
             }

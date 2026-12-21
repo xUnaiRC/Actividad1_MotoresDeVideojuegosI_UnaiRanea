@@ -9,11 +9,14 @@ public class PlayerMov : MonoBehaviour
     public bool seMueve;
     public bool tocaSuelo;
 
+    public Animator animator;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         rb = GetComponent<Rigidbody>();
         seMueve = true;
+        animator = GetComponent<Animator>();
     }
 
     // Update is called once per frame
@@ -30,12 +33,14 @@ public class PlayerMov : MonoBehaviour
 
         float angulo = Mathf.Atan2(vertical, -horizontal) * Mathf.Rad2Deg;
 
-        if (ObjectGrab.objetoAgarrado != null)
+        bool estaAgarrando = ObjectGrab.objetoAgarrado != null;
+
+        if (estaAgarrando)
         {
             //Conseguir vector para mirar a objeto
             Vector3 mirarObjeto = ObjectGrab.objetoAgarrado.transform.position - transform.position;
             float anguloDireccion = Mathf.Atan2(mirarObjeto.x, mirarObjeto.z) * Mathf.Rad2Deg;
-            rb.transform.rotation = Quaternion.Euler(0, anguloDireccion + 90, 0);
+            rb.transform.rotation = Quaternion.Euler(0, anguloDireccion, 0);
 
             seMueve = false;
         }
@@ -43,12 +48,19 @@ public class PlayerMov : MonoBehaviour
         {
             if (movimiento.magnitude > 0.1f)
             {
-                rb.transform.rotation = Quaternion.Euler(0, angulo, 0);
+                rb.transform.rotation = Quaternion.Euler(0, angulo - 90, 0);
             }
             seMueve = true;
         }
 
         salto();
+
+        if(animator != null)
+        {
+            animator.SetBool("IsPointing", estaAgarrando);
+            animator.SetBool("IsMoving", seMueve && movimiento.magnitude > 0.1f);
+            animator.SetBool("IsGrounded", tocaSuelo);
+        }
     }
 
     void salto()
@@ -57,26 +69,34 @@ public class PlayerMov : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Space) && seMueve == true && tocaSuelo == true)
         {
             rb.AddForce(Vector3.up * fuerzaSalto, ForceMode.Impulse);
+            tocaSuelo = false;
         }
     }
 
     private void OnCollisionEnter(Collision collision)
     {
-        tocaSuelo = true;
         //Comprobar si el juagdor toca el suelo
-        if (collision.gameObject.CompareTag("Suelo") || collision.gameObject.CompareTag("Caja"))
+        if (collision.gameObject.CompareTag("Suelo") || collision.gameObject.CompareTag("Caja") || collision.gameObject.CompareTag("Cannon"))
         {
-            
+            tocaSuelo = true;
+        }
+    }
+
+    private void OnCollisionStay(Collision collision)
+    {
+        //Comprobar si el juagdor toca el suelo
+        if (collision.gameObject.CompareTag("Suelo") || collision.gameObject.CompareTag("Caja") || collision.gameObject.CompareTag("Cannon"))
+        {
+            tocaSuelo = true;
         }
     }
 
     private void OnCollisionExit(Collision collision)
     {
-        tocaSuelo = false;
         //Comprobar si el juagdor toca el suelo
-        if (collision.gameObject.CompareTag("Suelo") || collision.gameObject.CompareTag("Caja"))
+        if (collision.gameObject.CompareTag("Suelo") || collision.gameObject.CompareTag("Caja") || collision.gameObject.CompareTag("Cannon"))
         {
-            
+            tocaSuelo = false;
         }
     }
 }

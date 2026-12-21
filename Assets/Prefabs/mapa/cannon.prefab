@@ -103,6 +103,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: cannon
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 05166291470d44d40ae10b45e114edb6, type: 3}
+      propertyPath: m_TagString
+      value: Cannon
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -160,6 +164,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CannonBullet
   bullet: {fileID: 3132448967104480049, guid: 3ac3d9dd135c0c344bab85d66630ea74, type: 3}
   origin: {fileID: 3467416626713204288}
+  player: {fileID: 0}
 --- !u!1 &2044048033739731896 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -8601647025890378869, guid: 05166291470d44d40ae10b45e114edb6, type: 3}

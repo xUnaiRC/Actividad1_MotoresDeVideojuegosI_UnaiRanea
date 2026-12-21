@@ -8,6 +8,7 @@ TagManager:
   - Caja
   - Llave
   - Bullet
+  - Cannon
   layers:
   - Default
   - TransparentFX
