@@ -9,6 +9,7 @@ TagManager:
   - Llave
   - Bullet
   - Cannon
+  - Corazon
   layers:
   - Default
   - TransparentFX

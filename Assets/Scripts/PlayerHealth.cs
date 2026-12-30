@@ -1,11 +1,13 @@
 using UnityEngine;
-using static UnityEngine.UI.Image;
+using UnityEngine.UI;
 
 public class PlayerHealth : MonoBehaviour
 {
     public GameObject player;
     public int playerLives = 3;
     private Vector3 origin;
+
+    public Image[] corazones;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -21,6 +23,28 @@ public class PlayerHealth : MonoBehaviour
         {
             player.transform.position = origin;
             playerLives = 3;
+            for(int i = 0; i < corazones.Length; i++)
+            {
+                corazones[i].enabled = true;
+            }
+        }
+    }
+
+    void QuitarVidas()
+    {
+        playerLives--;
+        for (int i = 0; i < corazones.Length; i++)
+        {
+            corazones[i].enabled = i < playerLives;
+        }
+    }
+
+    void RecuperarVidas()
+    {
+        playerLives++;
+        for (int i = 0; i < corazones.Length; i++)
+        {
+            corazones[i].enabled = i < playerLives;
         }
     }
 
@@ -28,11 +52,16 @@ public class PlayerHealth : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Bullet"))
         {
-            Rigidbody rb = collision.gameObject.GetComponent<Rigidbody>();
-            if (rb.linearVelocity.magnitude > 5f)
-            {
-                playerLives--;
-            }
+            QuitarVidas();
+        }
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Corazon"))
+        {
+            RecuperarVidas();
+            Destroy(other.gameObject);
         }
     }
 }
