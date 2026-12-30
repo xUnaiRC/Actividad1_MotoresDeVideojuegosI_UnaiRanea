@@ -10,17 +10,31 @@ public class ObjectGrab : MonoBehaviour
 
     private float fuerzaDisparo = 20f;
 
+    private LayerMask layerCaja;
+    private LayerMask layerPlayer;
+
+    public float distanciaJugador;
+    public static ObjectGrab ultimaCajaAgarrada;
+
+    private float timerMov = 0f;
+    private float duracionMov = 0.5f;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         rb = GetComponent<Rigidbody>();
         player = GameObject.FindGameObjectWithTag("Player");
+
+        layerCaja = LayerMask.NameToLayer("Box");
+        layerPlayer = LayerMask.NameToLayer("Player");
     }
 
     // Update is called once per frame
     void Update()
     {
-        if(agarrando == true)
+        timerMov += Time.deltaTime;
+
+        if (agarrando == true)
         {
             rb.useGravity = false;
         }
@@ -33,14 +47,28 @@ public class ObjectGrab : MonoBehaviour
         {
             DispararObjeto();
         }
+
+        if (ultimaCajaAgarrada == this && !agarrando && timerMov < duracionMov)
+        {
+            distanciaJugador = Vector3.Distance(transform.position, player.transform.position);
+
+            if (distanciaJugador < 1f)
+            {
+                transform.position += player.transform.forward;
+            }
+        }
     }
 
     private void OnMouseDown()
     {
         agarrando = true;
         objetoAgarrado = this;
+        gameObject.layer = layerCaja;
         rb.collisionDetectionMode = CollisionDetectionMode.Continuous;
+        ultimaCajaAgarrada = this;
+        IgnorarColision(true);
     }
+
     private void OnMouseDrag()
     {
         if (agarrando && objetoAgarrado == this)
@@ -56,6 +84,8 @@ public class ObjectGrab : MonoBehaviour
             nuevaPosicion.y = player.transform.position.y + alturaObjeto;
 
             transform.position = nuevaPosicion;
+
+            IgnorarColision(true);
         }
     }
 
@@ -63,9 +93,12 @@ public class ObjectGrab : MonoBehaviour
     {
         if (objetoAgarrado == this)
         {
+            timerMov = 0f;
             agarrando = false;
             objetoAgarrado = null;
+            gameObject.layer = 0;
             rb.collisionDetectionMode = CollisionDetectionMode.Discrete;
+            IgnorarColision(false);
         }
     }
 
@@ -74,12 +107,19 @@ public class ObjectGrab : MonoBehaviour
         agarrando = false;
         objetoAgarrado = null;
 
+        gameObject.layer = 0;
+
         rb.useGravity = true;
         rb.isKinematic = false;
 
         rb.AddForce(player.transform.forward * fuerzaDisparo, ForceMode.Impulse);
 
         rb.collisionDetectionMode = CollisionDetectionMode.Continuous;
+        IgnorarColision(false);
     }
 
+    private void IgnorarColision(bool ignorar)
+    {
+        Physics.IgnoreLayerCollision(layerCaja, layerPlayer, ignorar);
+    }
 }
